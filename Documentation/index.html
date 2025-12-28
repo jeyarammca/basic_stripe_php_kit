@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Basic Stripe PHP Kit</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            background: #f4f7f9;
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #6366f1;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #1e293b;
+            margin-top: 30px;
+        }
+
+        pre {
+            background: #1e293b;
+            color: #f8fafc;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        code {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .badge-info {
+            background: #dbeafe;
+            color: #1d4ed8;
+        }
+
+        .badge-warning {
+            background: #ffedd5;
+            color: #9a3412;
+        }
+
+        .steps {
+            margin-left: 20px;
+        }
+
+        .step-item {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Basic Stripe PHP Kit - Documentation</h1>
+        <p>Thank you for purchasing the <strong>Basic Stripe PHP Kit</strong>. This guide will help you set up and
+            customize the kit in minutes.</p>
+
+        <h2>1. Introduction</h2>
+        <p>This kit is designed for beginners and freelancers who want a quick, clean, and secure Stripe Checkout
+            integration without the overhead of heavy frameworks.</p>
+
+        <h2>2. Requirements</h2>
+        <ul>
+            <li>PHP 7.4 or higher</li>
+            <li>Composer</li>
+            <li>Stripe Account (Test or Live keys)</li>
+        </ul>
+
+        <h2>3. Installation</h2>
+        <div class="steps">
+            <div class="step-item">
+                <p><strong>Step 1: Upload Files</strong><br>Upload the contents of the <code>Source</code> folder to
+                    your web server.</p>
+            </div>
+            <div class="step-item">
+                <p><strong>Step 2: Configuration</strong><br>Rename <code>.env.example</code> to <code>.env</code> and
+                    fill in your Stripe API keys:</p>
+                <pre>STRIPE_PUBLISHABLE_KEY=pk_test_...
+STRIPE_SECRET_KEY=sk_test_...</pre>
+            </div>
+            <div class="step-item">
+                <p><strong>Step 3: Base URL</strong><br>Set your <code>BASE_URL</code> in the <code>.env</code> file to
+                    match your installation path.</p>
+            </div>
+        </div>
+
+        <h2>4. Customization</h2>
+        <p>You can change the product details in the <code>.env</code> file without touching the code:</p>
+        <pre>PRODUCT_NAME="Your Awesome Product"
+PRODUCT_PRICE=29.99
+PRODUCT_CURRENCY=usd</pre>
+
+        <h2>5. Support</h2>
+        <p>If you encounter any issues, please contact us via the CodeCanyon message board or email us at
+            jeyaramdevops@gmail.com.</p>
+
+        <p style="margin-top: 50px; font-style: italic; color: #666;">Version 1.0.0 | Created by Jeyaram.A</p>
+    </div>
+</body>
+
+</html>
